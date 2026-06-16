@@ -13,6 +13,7 @@
 <p align="center">
   <a href="#-philosophy">Philosophy</a> •
   <a href="#-key-architectural-pillars">Core Pillars</a> •
+  <a href="#-interactive-playground">Live Playground</a> •
   <a href="#-syntax--code-preview">Syntax Preview</a> •
   <a href="#-documentation">Documentation</a> •
   <a href="#-the-roadmap">Roadmap</a>
@@ -35,6 +36,16 @@ Designed for environments where software failure is not an option—cryptographi
 * **🛡️ Security-Native Architecture:** Memory-safe and structurally immutable by design, stripping away attack vectors before code even compiles.
 * **📊 DBS Rule Integration:** Advanced data and logical structuring that provides deep-level formal verification for complex database and state transitions.
 * **🛠️ Formal Logic Validation:** Built-in semantic analysis tools allowing the compiler to mathematically prove that the written code matches its behavioral specifications.
+
+---
+
+## 🎮 Interactive Playground (Run Live!)
+> ⚠️ **Development Status:** The standalone compiler and native CLI tools are currently under active development and are not yet available for local installation. 
+
+**However, you don't have to wait!** You can experience AZRA's structural behavior and logic evaluation right now. We have built an interactive, web-based simulator directly into our platform. 
+
+🚀 **Try the Live Playground here:** [azralang.online/main](https://azralang.online/main)  
+*(Experiment with DBS rule structures, formal logic logic blocks, and see how the deterministic syntax enforces safety in real-time!)*
 
 ---
 
