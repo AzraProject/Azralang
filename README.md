@@ -80,6 +80,16 @@ class CoreVerification {
 
 ---
 
+## ✉️ Contact
+
+For general inquiries, partnership requests, or media, reach us at:
+
+- **Official Email:** [info@azralang.online](mailto:info@azralang.online)
+
+We aim to respond to emails within 2–3 business days.
+
+---
+
 ## 🗺️ Project Roadmap
 
 ### Current Phase: **Phase 3 - Open Source Ecosystem**
