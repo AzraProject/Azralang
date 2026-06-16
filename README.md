@@ -1,59 +1,62 @@
-
 <div align="center">
 
 # 🌌 AZRA Programming Language
-### *The Next-Generation, Secure, Deterministic, and Machine-Verifiable Language Model*
 
-[![GitHub Stars](https://img.shields.io/github/stars/AzraProject/AZRA?style=for-the-badge&color=711c91&labelColor=1a1a1a)](https://github.com/AzraProject/AZRA)
+### *Next-Generation Deterministic Programming Language for Formal Verification & Cryptographic Systems*
+
+[![GitHub Stars](https://img.shields.io/github/stars/AzraProject/Azralang?style=for-the-badge&color=711c91&labelColor=1a1a1a)](https://github.com/AzraProject/Azralang)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00b4d8.svg?style=for-the-badge&labelColor=1a1a1a)](https://opensource.org/licenses/MIT)
 [![Website](https://img.shields.io/badge/Website-azralang.online-ff007f?style=for-the-badge&labelColor=1a1a1a)](https://azralang.online)
+[![Status](https://img.shields.io/badge/Status-Active%20Development-00d4ff?style=for-the-badge&labelColor=1a1a1a)](https://github.com/AzraProject/Azralang)
 
 ---
 
 <p align="center">
-  <a href="#-philosophy">Philosophy</a> •
-  <a href="#-key-architectural-pillars">Core Pillars</a> •
-  <a href="#-interactive-playground">Live Playground</a> •
-  <a href="#-syntax--code-preview">Syntax Preview</a> •
-  <a href="#-documentation">Documentation</a> •
-  <a href="#-the-roadmap">Roadmap</a>
+  <strong>Eliminating Runtime Ambiguity • Proving Correctness • Securing by Design</strong>
 </p>
 
 </div>
 
 ---
 
-## ⚡ The Philosophy
-**AZRA** is not just another syntax wrapper; it is a research-driven, deterministic programming language engineered from the ground up to solve runtime ambiguity and security vulnerabilities at the compiler level. By implementing a strict mathematical framework, AZRA guarantees machine-verifiable certainty and eliminates undefined behaviors entirely.
+## 🎯 What is AZRA?
 
-Designed for environments where software failure is not an option—cryptographic systems, formal verification structures, and deterministic logic models—AZRA brings absolute mathematical proof to modern computing.
+AZRA is a **research-driven, deterministic programming language** engineered to eliminate runtime unpredictability and security vulnerabilities. Designed for environments where failure is unacceptable—cryptographic systems, formal verification, distributed ledgers, and safety-critical applications—AZRA brings mathematical certainty to code.
 
----
-
-## 🏛️ Key Architectural Pillars
-
-* **🔒 Absolute Determinism:** Eliminates unpredictable runtime states, race conditions, and undefined side-effects by forcing mathematically bounded execution paths.
-* **🛡️ Security-Native Architecture:** Memory-safe and structurally immutable by design, stripping away attack vectors before code even compiles.
-* **📊 DBS Rule Integration:** Advanced data and logical structuring that provides deep-level formal verification for complex database and state transitions.
-* **🛠️ Formal Logic Validation:** Built-in semantic analysis tools allowing the compiler to mathematically prove that the written code matches its behavioral specifications.
+Unlike conventional languages that rely on runtime assumptions, AZRA enforces absolute determinism at compile-time, making every execution path mathematically provable.
 
 ---
 
-## 🎮 Interactive Playground (Run Live!)
-> ⚠️ **Development Status:** The standalone compiler and native CLI tools are currently under active development and are not yet available for local installation. 
+## 🏛️ Core Architecture
 
-**However, you don't have to wait!** You can experience AZRA's structural behavior and logic evaluation right now. We have built an interactive, web-based simulator directly into our platform. 
-
-🚀 **Try the Live Playground here:** [azralang.online/main](https://azralang.online/main)  
-*(Experiment with DBS rule structures, formal logic logic blocks, and see how the deterministic syntax enforces safety in real-time!)*
+| Pillar | Description |
+|--------|-------------|
+| **🔒 Absolute Determinism** | Eliminates unpredictable runtime states, race conditions, and undefined side-effects through mathematically bounded execution paths |
+| **🛡️ Security-Native Design** | Memory-safe and structurally immutable by default, stripping away attack vectors before compilation |
+| **📊 DBS Rule Integration** | Advanced data and logical structuring for deep-level formal verification in complex state transitions |
+| **✅ Formal Logic Validation** | Built-in semantic analysis allowing the compiler to mathematically prove code correctness |
 
 ---
 
-## 💻 Syntax & Code Preview
+## 🚀 Quick Start
 
-AZRA introduces a highly structured, clean, and deterministic syntax designed for formal checking:
+### 💻 Try AZRA Live
 
+The standalone compiler is currently under active development. However, you can experience AZRA's structural behavior and logic evaluation right now:
 
+**🎮 Interactive Playground:** [azralang.online/main](https://azralang.online/main)
+
+Experiment with:
+- DBS rule structures
+- Formal logic blocks
+- Deterministic syntax enforcement
+- Real-time verification
+
+---
+
+## 📝 Syntax Example
+
+```azra
 // Formal logic verification and structure enforcement in AZRA
 class CoreVerification {
     method validate(dbs_rule) {
@@ -63,18 +66,55 @@ class CoreVerification {
         return system.abort();
     }
 }
-📚 Documentation & Ecosystem
-​The conceptual models, language specifications, and core architecture papers are continuously updated on our official decentralized knowledge platform.
-​🌐 Official Domain: azralang.online
-​📖 Core Specifications: azralang.online/main
-​🗺️ The Roadmap
-​[x] Phase 1: Core Language Philosophy & Formal Specifications
-​[x] Phase 2: Launch Official Web Infrastructure & Conceptual Docs
-​[x] Phase 3: Establish Open-Source GitHub Ecosystem (AzraProject)
-​[ ] Phase 4: Lexer, Parser, and Abstract Syntax Tree (AST) Implementation
-​[ ] Phase 5: Compiler/Interpreter Core Alpha Engine Release
-​[ ] Phase 6: Community Dev-Kit & Formal Verification Tools
-​<div align="center">
-​Driven by Logic. Built for Certainty. 🧠
-​Developed by AzraProject • Tehran, Iran
-​</div>
+```
+
+---
+
+## 📚 Documentation & Resources
+
+| Resource | Link |
+|----------|------|
+| **Official Website** | [azralang.online](https://azralang.online) |
+| **Language Specifications** | [azralang.online/main](https://azralang.online/main) |
+| **GitHub Organization** | [github.com/AzraProject](https://github.com/AzraProject) |
+
+---
+
+## 🗺️ Project Roadmap
+
+### Current Phase: **Phase 3 - Open Source Ecosystem**
+
+```
+Phase 1: Core Language Philosophy & Formal Specifications          ✅ Complete
+Phase 2: Official Web Infrastructure & Conceptual Documentation    ✅ Complete
+Phase 3: Open-Source GitHub Ecosystem Establishment               🔄 In Progress
+├─ Phase 4: Lexer, Parser & Abstract Syntax Tree (AST)            ⏳ Planned
+├─ Phase 5: Compiler/Interpreter Core Alpha Engine                ⏳ Planned
+└─ Phase 6: Community Dev-Kit & Formal Verification Tools         ⏳ Planned
+```
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions from researchers, developers, and formal verification enthusiasts. 
+
+For guidelines on contributing, please refer to our contribution documentation (coming soon).
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the LICENSE file for details.
+
+---
+
+<div align="center">
+
+### 🧠 Driven by Logic. Built for Certainty.
+
+**Developed by [AzraProject](https://github.com/AzraProject) • Tehran, Iran**
+
+*Where mathematical proof meets programming reality.*
+
+</div>
