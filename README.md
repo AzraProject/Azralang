@@ -1,14 +1,21 @@
+ <div align="center">
+
 # AZRA Programming Language
 
-**An Independent Programming Language Research and Development Project**
+### An Independent Programming Language Research Project
 
-Explicit Source Structure · Language Architecture · Compiler Research
+**<span style="color:#FFD500">Structure First.</span> <span style="color:#800080">Built to Evolve.</span>**
 
+[![GitHub Stars](https://img.shields.io/github/stars/AzraProject/Azralang?style=for-the-badge&color=FFD500&label=STARS)](https://github.com/AzraProject/Azralang/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/AzraProject/Azralang?style=for-the-badge&color=800080&label=ISSUES)](https://github.com/AzraProject/Azralang/issues)
+[![Website](https://img.shields.io/badge/WEBSITE-azralang.online-111111?style=for-the-badge&logo=googlechrome&logoColor=FFD500)](https://azralang.online)
 
-\
+[Website](https://azralang.online) · [Playground](https://azralang.online/main) · [Specification](https://azralang.online/en-vers1) · [Research Blog](https://azralang.online/blog/) · [Community](https://azralang.online/community.html)
 
+</div>
 
-[Website](https://azralang.online) · [Playground](https://azralang.online/main) · [Specification](https://azralang.online/en-vers1) · [Research Blog](https://azralang.online/blog/) · [Community](https://azralang.online/community.html) · [GitHub](https://github.com/AzraProject)
+---
+
 
 ---
 
