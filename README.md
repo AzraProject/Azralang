@@ -1,571 +1,293 @@
  <div align="center">
 
-# AZRA Programming Language
+# AZRA
 
-### A Research-Driven Deterministic Programming Language
+### A New Direction in Programming Language Design
 
-**Formal Language Design · Structural Validation · Security-Oriented Computing**
+**Structure First. Research Driven. Built to Evolve.**
 
-[![GitHub Stars](https://img.shields.io/github/stars/AzraProject/Azralang?style=for-the-badge&color=800080&labelColor=111111)](https://github.com/AzraProject/Azralang)
-[![License](https://img.shields.io/badge/License-MIT-D4AF37?style=for-the-badge&labelColor=111111)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-azralang.online-800080?style=for-the-badge&labelColor=111111)](https://azralang.online)
-[![Development](https://img.shields.io/badge/Status-Active_Research-00BFA6?style=for-the-badge&labelColor=111111)](https://github.com/AzraProject/Azralang)
+AZRA is an independent programming language research project exploring explicit program structure, deterministic language design, and new approaches to compiler architecture.
 
-**Designed to Make Program Structure Explicit, Deterministic, and Verifiable.**
+[![GitHub Stars](https://img.shields.io/github/stars/AzraProject/Azralang?style=for-the-badge&color=D4AF37&labelColor=111111)](https://github.com/AzraProject/Azralang)
+[![GitHub Issues](https://img.shields.io/github/issues/AzraProject/Azralang?style=for-the-badge&color=800080&labelColor=111111)](https://github.com/AzraProject/Azralang/issues)
+[![Website](https://img.shields.io/badge/Website-AZRA-800080?style=for-the-badge&labelColor=111111)](https://azralang.online)
+[![Research](https://img.shields.io/badge/Focus-Language_Research-D4AF37?style=for-the-badge&labelColor=111111)](https://azralang.online/blog/)
 
-[Official Website](https://azralang.online) ·
-[Interactive Playground](https://azralang.online/main) ·
-[Language Specification](https://azralang.online/en-vers1) ·
+[Website](https://azralang.online) ·
+[Playground](https://azralang.online/main) ·
+[Specification](https://azralang.online/en-vers1) ·
 [Research Blog](https://azralang.online/blog/) ·
-[GitHub Organization](https://github.com/AzraProject)
+[Meet the Team](https://azralang.online/team)
 
 </div>
 
 ---
 
-## Table of Contents
+## About AZRA
 
-- [Introduction](#introduction)
-- [Project Vision](#project-vision)
-- [Core Design Principles](#core-design-principles)
-- [Language Architecture](#language-architecture)
-- [Quick Start](#quick-start)
-- [AZRA Syntax](#azra-syntax)
-- [Core Language Features](#core-language-features)
-- [DBS Structural Validation](#dbs-structural-validation)
-- [Target System](#target-system)
-- [AZRA and Other Programming Languages](#azra-and-other-programming-languages)
-- [Current Development Status](#current-development-status)
-- [Roadmap](#roadmap)
-- [Documentation and Research](#documentation-and-research)
-- [AI and Machine-Readable Resources](#ai-and-machine-readable-resources)
-- [Contributing](#contributing)
-- [Project Information](#project-information)
-- [License](#license)
+AZRA is a programming language and computer science research project founded in spring 2025.
 
----
+Its central idea is simple:
 
-## Introduction
+**What if the structure of a program could be made more explicit, predictable, and easier for machines to analyze?**
 
-**AZRA** is an independent, research-driven programming language project focused on deterministic language design, explicit program structure, and security-oriented computing.
+Rather than following conventional programming language patterns, AZRA explores its own approach to source-file organization, variable declarations, block structure, execution context, and control flow.
 
-AZRA explores an alternative approach to conventional programming syntax through a collection of original language concepts, including:
+The project is being developed as a long-term effort, with an evolving language specification, browser-based playground, research documentation, and plans for a dedicated compiler infrastructure.
 
-- Sequentially indexed variables.
-- Dash-delimited variable definitions.
-- Dash Block Separator (DBS).
-- Explicit execution-environment declarations.
-- Structured conditional chains.
-- Custom classes, methods, and functions.
-- Explicit file boundaries and processing declarations.
+## The Ideas Behind AZRA
 
-The objective is to make the structure and organization of a program more explicit and mechanically checkable.
+AZRA explores several distinctive language concepts:
 
-AZRA is being developed with long-term research directions involving formal verification, cryptographic computing, distributed systems, and specialized computing environments.
-
-> **Development notice:** AZRA is under active development. Its official language specification and browser-based playground are available, while the standalone compiler and complete execution infrastructure remain under development. The design goals described here should not be interpreted as guarantees of a released production compiler.
-
----
-
-## Project Vision
-
-AZRA began with a broader question:
-
-**Can programming languages be designed around explicit structural rules, predictable execution models, and stronger machine-checkable constraints?**
-
-Rather than simply introducing another syntax, AZRA explores a different relationship between source code, execution environments, and structural validation.
-
-Its long-term research vision extends beyond conventional software development into specialized computing systems and potential Neuro-Level Language research.
-
-The project distinguishes between:
-
-1. **The AZRA Language:** Its syntax, grammar, structural rules, and execution model.
-2. **The AZRA Project:** The broader research, infrastructure, development tools, community, and long-term technological vision.
-
----
-
-## Core Design Principles
-
-| Principle | Description |
+| Concept | Direction |
 |---|---|
-| Deterministic Language Design | Explicit syntax and ordered structural rules intended to reduce ambiguity. |
-| Structural Validation | DBS separators encode the expected number of lines in a code block. |
-| Security-Oriented Architecture | Explicit execution-environment declarations and controlled file relationships. |
-| Strict Variable Grammar | Sequential indexing and defined naming and assignment rules. |
-| Explicit Control Flow | A fixed conditional sequence using `is`, `reply`, `shoot`, and `wall()`. |
-| Extensible Language Architecture | Research into custom types, compiler infrastructure, and specialized execution environments. |
+| Sequential Variables | An indexed model for variable declarations |
+| DBS | A dash-based structural separator for code blocks |
+| Target System | Explicit execution-environment declarations |
+| Conditional Architecture | An ordered `is`, `reply`, `shoot`, `wall()` structure |
+| Classes and Methods | Custom object-oriented language constructs |
+| Explicit File Structure | Defined source-file boundaries and processing declarations |
 
-These principles describe AZRA's design direction. Their full enforcement depends on the implementation of the compiler and execution infrastructure.
+These are language-design concepts under development. Their implementation and enforcement depend on the evolving specification and compiler infrastructure.
 
 ---
 
-## Language Architecture
+## Explore the Language
 
-AZRA introduces several distinctive language mechanisms.
+### Try AZRA in Your Browser
 
-### 1. Variable Structure
+You can explore the language through the official interactive playground without setting up a local development environment.
 
-Variables use a numbered, dash-delimited format:
+<div align="center">
 
-```azra
--0name = "Amir"-
--1age = 16-
--2score = 98.5-
-```
+### [OPEN THE AZRA PLAYGROUND](https://azralang.online/main)
 
-Each variable has:
+</div>
 
-- A sequential numerical index.
-- A valid variable name.
-- An assigned value.
-- A mandatory opening and closing dash.
-
-### 2. Dash Block Separator (DBS)
-
-DBS is a structural rule requiring a separator consisting exclusively of dashes after a code block.
-
-The separator length corresponds to the number of lines in the preceding block.
-
-### 3. Target System
-
-AZRA introduces explicit execution-environment declarations through:
+### A Glimpse of AZRA Syntax
 
 ```azra
 Imvoke(:"system/64/user")
+
 World-type(:Azra | [ip=127.0.0.1])
-```
 
-These declarations form part of AZRA's proposed environment-identification and authorization model.
+-0value = 42-
 
-### 4. Explicit Control Flow
-
-Conditional execution follows a defined sequence:
-
-```azra
-is(:condition) ->
-    turn(:result)
-reply(:another_condition) ->
-    turn(:another_result)
-shoot() ->
-    turn(:fallback)
-wall()
-```
-
-The order of these elements is part of the language specification.
-
----
-
-## Quick Start
-
-AZRA currently provides a browser-based environment for exploring its syntax and language concepts.
-
-### Try AZRA
-
-**[Open the Interactive AZRA Playground](https://azralang.online/main)**
-
-### Basic Workflow
-
-1. Open the official playground.
-2. Create a source file using a numeric filename, such as `1.azr`.
-3. Start with the required `Imvoke` and `World-type` declarations.
-4. Define variables using sequential indices.
-5. Write your language structures and logic.
-6. Apply DBS separators to the required blocks.
-7. Add the processing declaration and final `Submit` instruction.
-
-For the complete language rules, consult the [official AZRA Cipher Syntax specification](https://azralang.online/en-vers1).
-
----
-
-## AZRA Syntax
-
-### A Complete Language Example
-
-The following example demonstrates classes, methods, functions, variables, conditional logic, and output.
-
-```azra
-Imvoke(:"system/64/user")
-World-type(:Azra | [ip=127.0.0.1])
---
-
--0p = Person("Armin", 17)-
--1res = p:category()-
---
-
-Class(:Person | [name:str, age:int])
-    Method(:category) ->str
-        is(:@age >= 60) ->
-            turn(:Senior)
-        reply(:@age >= 30) ->
-            turn(:Adult)
-        reply(:check_teen(@age)) ->
-            turn(:Teen)
-        shoot() ->
-            turn(:Child)
-        wall()
------------
-
-Func(:check_teen, age)
-    is(:age >= 13 && age < 20) ->
-        turn(:true)
-    shoot() ->
-        turn(:false)
-    wall()
-------
-
-Extract(:@1)
--
-Delog{int, str}
-Submit(:22.azr)
-```
-
-The example illustrates the language's current documented syntax. It is not a claim that the standalone compiler has been released.
-
-### File Structure
-
-| Instruction | Purpose |
-|---|---|
-| `Imvoke(...)` | Declares the execution system and authorization context. |
-| `World-type(...)` | Defines the execution environment. |
-| `Delog{...}` | Declares the data types selected for processing. |
-| `Submit(...)` | Marks the end of the source file. |
-
-`Submit` must be the final instruction.
-
-### Variable Definitions
-
-General structure:
-
-```azra
--<index><name> = <value>-
-```
-
-Examples:
-
-```azra
--0x = 100-
--1name = "AZRA"-
--2message = Hello World-
--3version = 1.0-
-```
-
-Rules:
-
-- Indexing starts at zero.
-- Indices must be sequential.
-- Gaps and negative indices are prohibited.
-- Variable names must begin with a letter.
-- Letters, underscores, and digits after a letter are supported.
-- Each definition occupies one line.
-- Single quotes are not permitted.
-- Double quotes are used for long strings and recommended for multi-word values.
-
-### Classes and Methods
-
-Class declaration:
-
-```azra
-Class(:Person | [name:str, age:int])
--
-```
-
-Method declaration:
-
-```azra
-Method(:greet) ->str
-    turn(:Hello)
---
-```
-
-Methods belong to classes and can return values using `turn`.
-
-### Functions
-
-Functions are independent logical structures:
-
-```azra
-Func(:check_age, age)
-    is(:age >= 18) ->
-        turn(:true)
-    shoot() ->
-        turn(:false)
-    wall()
-------
-```
-
-### Output
-
-AZRA uses `Extract` to output literals and supported references:
-
-```azra
-Extract(:Hello World)
-```
-
-```azra
-Extract(:@1)
-```
-
-### Conditional Logic
-
-AZRA's conditional chain uses four structural elements:
-
-| Keyword | Purpose |
-|---|---|
-| `is` | Primary condition |
-| `reply` | Additional conditional branch |
-| `shoot` | Fallback branch |
-| `wall()` | Terminates the conditional chain |
-
-Only the first matching branch is intended to execute.
-
----
-
-## DBS Structural Validation
-
-**DBS — Dash Block Separator** is one of AZRA's defining language concepts.
-
-A DBS separator consists only of dash characters.
-
-Its length must equal the number of lines in the preceding block.
-
-### Example: Two-Line Block
-
-```azra
--0x = Hello World-
-Extract(:Hello World)
---
-```
-
-The block contains two lines, so its DBS separator contains two dashes.
-
-### Example: Three-Line Block
-
-```azra
--0x = 10-
--1y = 20-
 Extract(:@0)
----
+
+Submit(:1.azr)
 ```
 
-The block contains three lines, so its DBS separator contains three dashes.
+This is an illustrative syntax excerpt. Consult the official specification for the complete grammar and current language rules.
 
-### DBS Error Categories
+### Core Language Elements
 
-| Error | Description |
+| Element | Purpose |
 |---|---|
-| `DBS-Mismatch` | Separator length does not match the block line count. |
-| `DBS-Missing` | A required separator is absent. |
-| `DBS-Invalid` | The separator contains invalid characters. |
+| `Imvoke` | Declares the system context |
+| `World-type` | Describes the execution environment |
+| `Class` | Defines a class |
+| `Method` | Defines a class method |
+| `Func` | Defines a function |
+| `is` | Starts a conditional branch |
+| `reply` | Defines an additional condition |
+| `shoot` | Defines a fallback branch |
+| `wall()` | Terminates a conditional structure |
+| `Extract` | Handles output |
+| `Submit` | Defines the source-file submission instruction |
 
-DBS is a structural consistency mechanism. It should not be confused with a cryptographic signature, digital authentication, or a complete proof of program correctness.
-
----
-
-## Target System
-
-The Target System is AZRA's approach to describing the execution environment associated with a source file.
-
-Two instructions define its current documented structure:
-
-```azra
-Imvoke(:"system/64/user.001.alpha")
-World-type(:Azra | [ip=127.0.0.1])
-```
-
-The intended design includes:
-
-- Explicit system identification.
-- Environment declarations.
-- Execution authorization rules.
-- A future specialized AZRA execution device.
-
-The implementation and enforcement of these concepts remain part of the project's development roadmap.
-
-Read more:
-
-[The Target System: How AZRA Locks Code to a Single Machine](https://azralang.online/blog/azra-target-system-explained)
+For complete syntax rules, visit the [AZRA Language Specification](https://azralang.online/en-vers1).
 
 ---
 
-## AZRA and Other Programming Languages
+## The DBS Concept
 
-AZRA explores a different approach to language structure compared with established languages.
+**DBS — Dash Block Separator** is one of AZRA's defining structural ideas.
 
-| Concept | Conventional Language Approach | AZRA Design |
-|---|---|---|
-| Variable definitions | Language-dependent naming and assignment | Sequentially indexed definitions |
-| Block boundaries | Braces, indentation, or keywords | DBS structural separators |
-| Conditional logic | Language-dependent branching syntax | Ordered conditional chain |
-| Execution environment | Often configured externally | Explicit file declarations |
-| Source filenames | Generally flexible | Numeric-only filenames |
-| Language interoperability | Language-dependent imports and interfaces | Research into conversion to AZRA source |
+It explores the use of dash-based separators to represent the boundaries and expected structure of code blocks.
 
-This is a conceptual comparison of language design, not a benchmark or a claim that AZRA currently outperforms established programming languages.
+The goal is to make block organization explicit and provide additional information for structural validation.
+
+DBS is a language-structure mechanism, not a cryptographic signature or proof that a program is secure.
+
+Read the [DBS research and specification](https://azralang.online/blog/).
 
 ---
 
-## Current Development Status
+## Research Directions
 
-AZRA is currently in its open-source ecosystem and specification development stage.
+AZRA is intended to grow beyond a syntax experiment into a serious programming-language engineering project.
 
-| Component | Status |
+Current and planned research directions include:
+
+- **Compiler Engineering:** Lexer, parser, AST, intermediate representations, and code generation.
+- **Programming Language Theory:** Grammar design, type systems, semantics, and language architecture.
+- **Formal Methods:** Research into methods for analyzing and validating program behavior.
+- **Structural Validation:** Exploring how explicit source structure can support machine-checkable rules.
+- **Developer Tooling:** Better editing, diagnostics, documentation, and language-development workflows.
+- **Language Ergonomics:** Investigating how language design affects readability and developer experience.
+
+These are research directions, not claims that all corresponding tools or capabilities are already implemented.
+
+---
+
+## Development Status
+
+AZRA is actively evolving. The project distinguishes between published language concepts and implemented infrastructure.
+
+| Component | Current Status |
 |---|---|
-| Language philosophy | Complete |
+| Language vision and design direction | Established |
 | Initial language specification | Published |
 | Official website | Available |
-| Research blog | Available |
+| Research documentation | Available |
 | Browser playground | Available |
-| GitHub ecosystem | In progress |
-| Lexer | Planned |
-| Parser | Planned |
-| Abstract Syntax Tree (AST) | Planned |
+| GitHub development ecosystem | Growing |
+| Lexer and parser | Planned |
+| Abstract Syntax Tree | Planned |
 | Standalone compiler | Planned |
-| Compiler Alpha | Planned |
-| Formal verification toolkit | Planned |
-| Community development tools | Planned |
+| Formal verification toolkit | Research direction |
+| Developer SDK and tooling | Planned |
 
-**Important:** The presence of a documented language feature does not automatically mean that it is implemented in a released standalone compiler.
+The repository and official specification should be treated as the primary references for implementation status.
 
 ---
 
 ## Roadmap
 
-```text
-PHASE 1 — Language Philosophy & Formal Specifications
-STATUS: COMPLETE
+### Phase 01 — Language Foundations
+Establish the language's core ideas, syntax, structural rules, and documentation.
 
-PHASE 2 — Official Web Infrastructure & Documentation
-STATUS: COMPLETE
+### Phase 02 — Public Infrastructure
+Build the website, interactive playground, specification, and research resources.
 
-PHASE 3 — Open-Source Ecosystem
-STATUS: IN PROGRESS
+### Phase 03 — Open Development
+Improve repository organization, testing, contribution workflows, and collaboration.
 
-PHASE 4 — Lexer, Parser & Abstract Syntax Tree
-STATUS: PLANNED
+### Phase 04 — Compiler Foundations
+Develop the lexer, parser, AST, and foundational compiler components.
 
-PHASE 5 — Compiler / Interpreter Core Alpha
-STATUS: PLANNED
+### Phase 05 — Execution Infrastructure
+Explore interpreter/compiler architecture and execution models.
 
-PHASE 6 — Community Development Kit & Verification Tools
-STATUS: PLANNED
-```
+### Phase 06 — Developer Ecosystem
+Develop language tooling, testing infrastructure, diagnostics, and research utilities.
 
-The roadmap represents the project's intended development sequence and may evolve as research progresses.
+The roadmap is a development direction and may change as the project evolves.
 
 ---
 
-## Documentation and Research
+## Join the AZRA Project
 
-Explore AZRA's official resources:
+AZRA is looking for people who are interested in building something from the foundations up.
 
-### Language Documentation
+You do not need to be an expert in every area. Different perspectives and skills can help shape the project.
 
-- [Official Language Specification](https://azralang.online/en-vers1)
-- [Interactive Playground](https://azralang.online/main)
+### Areas Where You Can Contribute
+
+| Area | Potential Contributions |
+|---|---|
+| Compiler Development | Lexer, parser, AST, compiler architecture |
+| Language Design | Grammar, syntax, semantics, type systems |
+| Computer Science Research | Formal methods, programming language theory |
+| Developer Tools | Syntax highlighting, editors, diagnostics |
+| Testing | Test cases, edge cases, validation |
+| Documentation | Tutorials, technical writing, specification review |
+| Web Development | Playground, website, developer experience |
+
+### How to Get Involved
+
+1. Explore the [official website](https://azralang.online).
+2. Read the [language specification](https://azralang.online/en-vers1).
+3. Explore the [GitHub repository](https://github.com/AzraProject/Azralang).
+4. Browse existing [issues](https://github.com/AzraProject/Azralang/issues).
+5. Open an issue to discuss an idea, report a problem, or propose a contribution.
+6. Contact the project team for collaboration opportunities.
+
+### Let's Build It Together
+
+Interested in programming language architecture, compiler engineering, or computer science research?
+
+**Your ideas and contributions can help shape the future direction of AZRA.**
+
+<div align="center">
+
+[![Explore Issues](https://img.shields.io/badge/Explore_Issues-800080?style=for-the-badge&labelColor=111111)](https://github.com/AzraProject/Azralang/issues)
+
+[![Contact the Team](https://img.shields.io/badge/Contact_the_Team-D4AF37?style=for-the-badge&labelColor=111111)](https://azralang.online/team)
+
+</div>
+
+---
+
+## Documentation and Resources
+
+### Official Resources
+
+- [AZRA Official Website](https://azralang.online)
+- [Project Overview and Playground](https://azralang.online/main)
+- [Language Specification](https://azralang.online/en-vers1)
 - [Frequently Asked Questions](https://azralang.online/FAQ)
 - [About AZRA](https://azralang.online/About)
+- [Team and Collaboration](https://azralang.online/team)
 
-### Technical Articles
+### Research and Articles
 
-- [What Is AZRA? The Language, the Project, and the Vision](https://azralang.online/blog/what-is-azra-vision)
-- [Your First AZRA Program: A Practical Walkthrough](https://azralang.online/blog/first-azra-program-python-comparison)
-- [Why AZRA Files Can Only Be Named With Numbers](https://azralang.online/blog/azra-numeric-filenames)
-- [The Target System Explained](https://azralang.online/blog/azra-target-system-explained)
-- [The Elastic Paradox](https://azralang.online/blog/elastic-paradox-azra-consciousness)
-- [Cross-Language Code Conversion](https://azralang.online/blog/azra-cross-language-conversion)
+- [AZRA Research Blog](https://azralang.online/blog/)
+- [What Is AZRA?](https://azralang.online/blog/what-is-azra-vision)
+- [First AZRA Program](https://azralang.online/blog/first-azra-program-python-comparison)
+- [Numeric Filename Design](https://azralang.online/blog/azra-numeric-filenames)
+- [Target System](https://azralang.online/blog/azra-target-system-explained)
+- [Cross-Language Conversion](https://azralang.online/blog/azra-cross-language-conversion)
 
-### Project Resources
+### Development
 
-- [Official Website](https://azralang.online)
-- [International Website](https://global.azralang.online)
-- [Official Blog](https://azralang.online/blog/)
-- [Developer Community](https://azralang.online/community.html)
+- [Main Repository](https://github.com/AzraProject/Azralang)
 - [GitHub Organization](https://github.com/AzraProject)
-
----
-
-## AI and Machine-Readable Resources
-
-AZRA maintains dedicated reference documents to make its language design, terminology, specifications, and development status easier for automated systems and AI assistants to understand.
-
-| Resource | Purpose |
-|---|---|
-| [llms.txt](https://azralang.online/llms.txt) | Concise project overview and primary reference links. |
-| [llms-full.txt](https://azralang.online/llms-full.txt) | Extended project, language, and specification context. |
-| [Official Specification](https://azralang.online/en-vers1) | Canonical language syntax reference. |
-| [Research Blog](https://azralang.online/blog/) | Technical explanations and project updates. |
-| [GitHub Repository](https://github.com/AzraProject/Azralang) | Public source and project development information. |
-
-These resources are intended to improve machine-readable project documentation and help search engines, crawlers, and AI assistants identify authoritative AZRA information.
-
-For accurate technical information, the official language specification and repository should take precedence over informal summaries.
-
----
-
-## Contributing
-
-AZRA welcomes developers, programming-language researchers, compiler engineers, and contributors interested in language architecture.
-
-Potential areas of contribution include:
-
-- Lexer and parser development.
-- Grammar design.
-- Abstract Syntax Tree architecture.
-- Compiler engineering.
-- Language testing.
-- Documentation and tutorials.
-- Formal methods research.
-- Development tooling.
-
-### How to Contribute
-
-1. Explore the official specification.
-2. Review the existing repository.
-3. Open an issue describing your proposed improvement.
-4. Discuss significant language changes before implementation.
-5. Submit a pull request when contribution guidelines are available.
-
-[Open an Issue](https://github.com/AzraProject/Azralang/issues)
+- [Open Issues](https://github.com/AzraProject/Azralang/issues)
 
 ---
 
 ## Project Information
 
-| Field | Information |
+| Field | Details |
 |---|---|
 | Project | AZRA Programming Language |
 | Organization | AzraProject |
-| Category | Programming Language / Computer Science |
-| Development Model | Open Source |
-| License | MIT |
-| Official Website | https://azralang.online |
-| Main Repository | https://github.com/AzraProject/Azralang |
+| Category | Programming Language Research |
+| Project Started | Spring 2025 |
+| Development Model | Public Repository |
+| Official Website | [azralang.online](https://azralang.online) |
 | Contact | info@azralang.online |
-| Initial Project Spark | Spring 2025 |
 
-### Project Leadership
+### Founder and Project Leadership
 
-AZRA was founded by Amirreza Fakhrai Nejad, who leads the language's design, research direction, and development.
+AZRA was founded by Amirreza Fakhrai Nejad, who leads the project's language design, research direction, and development.
 
-The project is based in Tehran, Iran, and is intended to grow into an international open-source research and development community.
+Learn more on the [official team page](https://azralang.online/team).
 
 ---
 
 ## License
 
-AZRA is distributed under the **MIT License**.
+A license file was not found in the repository when this README was reviewed.
 
-See the [LICENSE](LICENSE) file for complete licensing terms.
+Add the intended license to the repository before advertising a specific reuse license.
 
 ---
 
 <div align="center">
 
-### Driven by Logic. Built for Certainty.
+# AZRA
 
-**AZRA — Exploring a More Explicit Approach to Programming Language Design.**
+### Structure First. Built to Evolve.
 
-[Website](https://azralang.online) · [GitHub](https://github.com/AzraProject/Azralang) · [Playground](https://azralang.online/main)
+An independent effort to explore new possibilities in programming language design.
+
+[Website](https://azralang.online) ·
+[GitHub](https://github.com/AzraProject/Azralang) ·
+[Playground](https://azralang.online/main) ·
+[Research](https://azralang.online/blog/)
 
 **Developed by AzraProject**
 
