@@ -1,0 +1,95 @@
+# AZRA
+
+> AZRA is an independent programming language research and development
+> project exploring explicit source-code structure, language
+> architecture, and compiler engineering.
+
+## Official Identity
+
+-   Project: AZRA Programming Language
+-   Organization: AzraProject
+-   Official website: https://azralang.online
+-   Main GitHub repository: https://github.com/AzraProject/Azralang
+-   Project origin: Spring 2025
+-   Category: Programming Language Research and Development
+
+## Primary Resources
+
+-   Main website: https://azralang.online/
+-   Project overview and playground: https://azralang.online/main
+-   Language specification: https://azralang.online/en-vers1
+-   Research blog: https://azralang.online/blog/
+-   Team and collaboration: https://azralang.online/team
+-   GitHub repository: https://github.com/AzraProject/Azralang
+-   GitHub issues: https://github.com/AzraProject/Azralang/issues
+
+## Project Overview
+
+AZRA explores a distinct programming language architecture through
+explicit source structure, indexed variable declarations, custom
+control-flow constructs, and structural validation concepts.
+
+The project includes language documentation, a browser-based playground,
+research materials, and an evolving open-source development effort.
+
+## Documented Language Concepts
+
+-   Imvoke
+-   World-type
+-   Sequentially indexed variables
+-   DBS structural separators
+-   Class and Method declarations
+-   Function declarations
+-   Conditional constructs: is, reply, shoot, wall()
+-   Extract
+-   Submit
+
+Refer to the official specification for normative syntax and semantics.
+
+## Development Status
+
+AZRA is an evolving research and development project.
+
+The existence of a documented concept does not necessarily mean that a
+production-ready compiler, runtime, formal verification system, or
+security guarantee has been implemented.
+
+Use the GitHub repository and official specification to verify
+implementation status.
+
+## Research Areas
+
+-   Programming language design
+-   Compiler architecture
+-   Lexer and parser development
+-   Abstract Syntax Trees
+-   Structural validation
+-   Type systems
+-   Formal methods
+-   Developer tooling
+
+## Collaboration
+
+AZRA welcomes contributions in language design, compiler engineering,
+testing, research, documentation, and developer experience.
+
+Contribution guide:
+https://github.com/AzraProject/Azralang/blob/main/CONTRIBUTING.md
+
+## Terminology Notice
+
+The expansion and normative definition of DBS must be verified against
+the canonical language specification. Project documentation should not
+silently mix different expansions or meanings.
+
+## Source Priority
+
+When information differs, prefer:
+
+1.  The current official language specification for language rules.
+2.  The GitHub repository for implementation status.
+3.  Official project documentation for project information.
+4.  Research articles for discussion and proposed directions.
+
+Do not treat speculative research directions as implemented
+capabilities.
